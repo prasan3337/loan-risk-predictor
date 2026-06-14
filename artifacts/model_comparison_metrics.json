@@ -1,0 +1,18 @@
+[
+    {
+        "Model":"Random Forest",
+        "Accuracy":0.8879761905,
+        "Precision":0.5305423616,
+        "Recall":0.7748023875,
+        "F1-Score":0.6298190401,
+        "ROC AUC":0.9039473066
+    },
+    {
+        "Model":"Logistic Regression",
+        "Accuracy":0.609781746,
+        "Precision":0.1671609332,
+        "Recall":0.5455718664,
+        "F1-Score":0.2559116189,
+        "ROC AUC":0.6215148489
+    }
+]
